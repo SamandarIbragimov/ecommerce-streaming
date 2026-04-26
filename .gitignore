@@ -1,0 +1,7 @@
+# .gitignore
+__pycache__/
+*.pyc
+venv/
+.env
+dbt_project/target/
+dbt_project/dbt_packages/
